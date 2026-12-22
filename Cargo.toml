@@ -1,0 +1,20 @@
+[package]
+name = "elustudio"
+version = "0.1.0"
+edition = "2024"
+description = "Run local LLMs with vLLM from a native GTK4 and libadwaita interface"
+
+[dependencies]
+gtk = { package = "gtk4", version = "0.11.5", features = ["v4_12"] }
+adw = { package = "libadwaita", version = "0.9.2", features = ["v1_5"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+reqwest = { version = "0.12", default-features = false, features = ["blocking", "json", "rustls-tls"] }
+pulldown-cmark = "0.13"
+nvml-wrapper = "0.13"
+shell-words = "1"
+libc = "0.2"
+
+[profile.release]
+strip = true
+lto = "thin"

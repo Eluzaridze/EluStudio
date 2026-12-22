@@ -1,0 +1,5 @@
+/target
+/build
+/EluStudio-x86_64.AppImage
+/squashfs-root
+*.AppImage
